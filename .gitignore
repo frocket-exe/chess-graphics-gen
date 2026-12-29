@@ -1,2 +1,5 @@
 .venv/
 *.pgn
+/pieces
+*.svg
+*.png
