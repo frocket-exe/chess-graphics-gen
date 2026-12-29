@@ -3,3 +3,5 @@
 /pieces
 *.svg
 *.png
+/boards
+__pycache__
